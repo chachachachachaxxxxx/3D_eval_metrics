@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evaluation-metrics"
+version = "0.2.0"
+description = "3D Evaluation Metrics Library"
+requires-python = ">=3.8"
+
+[tool.setuptools.packages.find]
+include = ["metrics*"]
